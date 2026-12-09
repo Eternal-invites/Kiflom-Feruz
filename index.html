@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kiflom &amp; Feruz — Wedding Invitation</title>
+  <meta name="description" content="Together with their families, Kiflom & Feruz joyfully invite you to celebrate their wedding on February 13, 2027.">
+  <meta name="theme-color" content="#F7F2E9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-locked">
+
+  <!-- ============ SHARED SVG ARTWORK ============ -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <path id="petal" d="M0,-6 C-11,-16 -10,-32 0,-40 C10,-32 11,-16 0,-6Z"/>
+      <path id="petal-s" d="M0,-3 C-5,-9 -5,-17 0,-22 C5,-17 5,-9 0,-3Z"/>
+      <path id="leaf" d="M0,0 C4,-7 13,-8 18,0 C13,8 4,7 0,0Z"/>
+
+      <g id="flower" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round">
+        <g fill="currentColor" fill-opacity=".28">
+          <use href="#petal"/>
+          <use href="#petal" transform="rotate(45)"/>
+          <use href="#petal" transform="rotate(90)"/>
+          <use href="#petal" transform="rotate(135)"/>
+          <use href="#petal" transform="rotate(180)"/>
+          <use href="#petal" transform="rotate(225)"/>
+          <use href="#petal" transform="rotate(270)"/>
+          <use href="#petal" transform="rotate(315)"/>
+        </g>
+        <g fill="currentColor" fill-opacity=".55" transform="rotate(22.5)">
+          <use href="#petal-s"/>
+          <use href="#petal-s" transform="rotate(45)"/>
+          <use href="#petal-s" transform="rotate(90)"/>
+          <use href="#petal-s" transform="rotate(135)"/>
+          <use href="#petal-s" transform="rotate(180)"/>
+          <use href="#petal-s" transform="rotate(225)"/>
+          <use href="#petal-s" transform="rotate(270)"/>
+          <use href="#petal-s" transform="rotate(315)"/>
+        </g>
+        <circle r="4.5" fill="currentColor"/>
+      </g>
+
+      <g id="sprig">
+        <path d="M0,0 C40,-6 80,-4 120,-18" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+        <g fill="currentColor">
+          <use href="#leaf" transform="translate(16,-2) rotate(-50)"/>
+          <use href="#leaf" transform="translate(30,-3) rotate(38)"/>
+          <use href="#leaf" transform="translate(47,-5) rotate(-55)"/>
+          <use href="#leaf" transform="translate(62,-6) rotate(32)"/>
+          <use href="#leaf" transform="translate(79,-8) rotate(-60)"/>
+          <use href="#leaf" transform="translate(94,-11) rotate(26)"/>
+          <use href="#leaf" transform="translate(119,-18) rotate(-14)"/>
+        </g>
+      </g>
+
+      <symbol id="sym-flower" viewBox="-44 -44 88 88"><use href="#flower"/></symbol>
+
+      <symbol id="sym-divider" viewBox="0 0 360 56">
+        <use href="#flower" transform="translate(180,28) scale(.52)"/>
+        <use href="#sprig" transform="translate(208,31) scale(1.1)"/>
+        <use href="#sprig" transform="translate(152,31) scale(-1.1,1.1)"/>
+      </symbol>
+
+      <symbol id="sym-corner" viewBox="0 0 220 220">
+        <use href="#sprig" transform="translate(50,50) rotate(6) translate(24,0) scale(1.25)"/>
+        <use href="#sprig" transform="translate(50,50) rotate(84) translate(24,0) scale(1.25,-1.25)"/>
+        <use href="#sprig" transform="translate(50,50) rotate(45) translate(26,0) scale(.85)"/>
+        <use href="#flower" transform="translate(50,50) scale(.72)"/>
+        <use href="#flower" transform="translate(118,22) scale(.26)"/>
+        <use href="#flower" transform="translate(22,118) scale(.26)"/>
+      </symbol>
+
+      <symbol id="sym-pin" viewBox="0 0 48 64">
+        <path d="M24,2 C11.5,2 2,11.6 2,23.6 C2,39 24,62 24,62 C24,62 46,39 46,23.6 C46,11.6 36.5,2 24,2Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="24" cy="23" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <circle cx="24" cy="23" r="2.6" fill="currentColor"/>
+      </symbol>
+
+      <!-- ======== embossed floral line-art motifs (envelope) ======== -->
+      <!-- daisy: narrow rounded petals, open center -->
+      <g id="m-daisy" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
+        <path d="M0,-5 C-5,-11 -6,-22 0,-27 C6,-22 5,-11 0,-5Z"/>
+        <path d="M0,-5 C-5,-11 -6,-22 0,-27 C6,-22 5,-11 0,-5Z" transform="rotate(60)"/>
+        <path d="M0,-5 C-5,-11 -6,-22 0,-27 C6,-22 5,-11 0,-5Z" transform="rotate(120)"/>
+        <path d="M0,-5 C-5,-11 -6,-22 0,-27 C6,-22 5,-11 0,-5Z" transform="rotate(180)"/>
+        <path d="M0,-5 C-5,-11 -6,-22 0,-27 C6,-22 5,-11 0,-5Z" transform="rotate(240)"/>
+        <path d="M0,-5 C-5,-11 -6,-22 0,-27 C6,-22 5,-11 0,-5Z" transform="rotate(300)"/>
+      </g>
+
+      <!-- tulip bloom with stem and leaves -->
+      <g id="m-tulip" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
+        <path d="M0,-34 C-12,-34 -18,-22 -15,-9 C-12,2 -5,6 0,6 C5,6 12,2 15,-9 C18,-22 12,-34 0,-34Z"/>
+        <path d="M0,-34 C-7,-27 -9,-14 -6,-1"/>
+        <path d="M0,-34 C7,-27 9,-14 6,-1"/>
+        <path d="M0,-34 C-1,-24 -1,-10 0,4"/>
+        <path d="M0,6 C0,24 -1,36 -2,48"/>
+        <path d="M-1,26 C-12,22 -18,12 -19,2 C-10,4 -3,12 -1,26Z"/>
+        <path d="M-2,40 C8,36 14,27 15,17 C7,19 0,27 -2,40Z"/>
+      </g>
+
+      <!-- small bud on a curved stem -->
+      <g id="m-bud" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M0,-16 C-7,-16 -10,-9 -9,-3 C-8,2 -3,4 0,4 C3,4 8,2 9,-3 C10,-9 7,-16 0,-16Z"/>
+        <path d="M0,-16 C-4,-12 -5,-5 -3,2"/>
+        <path d="M0,-16 C4,-12 5,-5 3,2"/>
+        <path d="M0,4 C1,16 4,26 9,34"/>
+        <path d="M4,18 C-3,15 -7,9 -8,2 C-2,4 3,9 4,18Z"/>
+      </g>
+
+      <!-- leafy branch -->
+      <g id="m-branch" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M0,0 C22,-8 44,-26 52,-52"/>
+        <path d="M8,-4 C2,-14 2,-24 6,-32 C12,-24 13,-13 8,-4Z"/>
+        <path d="M20,-12 C16,-23 18,-33 24,-40 C28,-30 27,-19 20,-12Z"/>
+        <path d="M31,-22 C29,-33 33,-42 40,-48 C42,-38 39,-28 31,-22Z"/>
+        <path d="M41,-33 C41,-43 46,-51 54,-55 C54,-45 49,-37 41,-33Z"/>
+        <path d="M14,-8 C24,-6 32,0 36,8 C27,8 19,2 14,-8Z"/>
+        <path d="M27,-18 C36,-15 43,-9 46,-1 C38,0 30,-7 27,-18Z"/>
+        <path d="M38,-29 C47,-27 54,-22 57,-14 C49,-13 41,-19 38,-29Z"/>
+      </g>
+
+      <!-- embossing: soft shadow below-right, highlight above-left -->
+      <filter id="emboss" x="-8%" y="-8%" width="116%" height="116%">
+        <feDropShadow dx="1.4" dy="1.8" stdDeviation="1.1" flood-color="#8a734d" flood-opacity=".3" result="sh"/>
+        <feDropShadow in="sh" dx="-1" dy="-1.2" stdDeviation=".9" flood-color="#ffffff" flood-opacity=".9"/>
+      </filter>
+      <filter id="paper-grain" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7" result="n"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 .5  0 0 0 0 .38  0 0 0 0 .18  .5 0 0 0 -.1" result="g"/>
+        <feComposite in="g" in2="SourceGraphic" operator="in"/>
+      </filter>
+
+      <linearGradient id="paper-grad" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#fbf7ee"/>
+        <stop offset=".55" stop-color="#f7f2e9"/>
+        <stop offset="1" stop-color="#f2ead9"/>
+      </linearGradient>
+      <linearGradient id="flap-grad" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#fdfaf3"/>
+        <stop offset=".7" stop-color="#f8f3e8"/>
+        <stop offset="1" stop-color="#f4eddd"/>
+      </linearGradient>
+      <radialGradient id="wax-grad" cx=".35" cy=".3" r=".85">
+        <stop offset="0" stop-color="#f6e7bd"/>
+        <stop offset=".22" stop-color="#dcbc76"/>
+        <stop offset=".5" stop-color="#C5A15B"/>
+        <stop offset=".78" stop-color="#A9823D"/>
+        <stop offset="1" stop-color="#87662a"/>
+      </radialGradient>
+      <radialGradient id="wax-inner" cx=".38" cy=".32" r=".8">
+        <stop offset="0" stop-color="#eace8d"/>
+        <stop offset=".55" stop-color="#C5A15B"/>
+        <stop offset="1" stop-color="#a37e3a"/>
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <!-- ============ ENVELOPE OPENING ============ -->
+  <div class="opener" id="opener">
+    <div class="env-stage">
+      <div class="envelope" id="envelope">
+
+        <!-- envelope face: creases + scattered embossed florals -->
+        <div class="env-body">
+          <svg class="env-face" viewBox="0 0 500 720" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="500" height="720" fill="url(#paper-grad)"/>
+            <g class="creases" stroke-linecap="round">
+              <path d="M4,716 L250,372" stroke="#dccfb4" stroke-width="1.6"/>
+              <path d="M4,717.5 L250,373.5" stroke="#fffdf7" stroke-width="1"/>
+              <path d="M496,716 L250,372" stroke="#dccfb4" stroke-width="1.6"/>
+              <path d="M496,717.5 L250,373.5" stroke="#fffdf7" stroke-width="1"/>
+              <path d="M4,130 L250,372" stroke="#e4d8c0" stroke-width="1.2" opacity=".7"/>
+              <path d="M496,130 L250,372" stroke="#e4d8c0" stroke-width="1.2" opacity=".7"/>
+            </g>
+            <g filter="url(#emboss)" color="#fdfaf1" opacity=".95">
+              <use href="#m-daisy" transform="translate(66,84) scale(.9) rotate(-14)"/>
+              <use href="#m-branch" transform="translate(52,556) scale(1.15) rotate(8)"/>
+              <use href="#m-tulip" transform="translate(408,488) scale(.95) rotate(6)"/>
+              <use href="#m-daisy" transform="translate(436,616) scale(.75) rotate(24)"/>
+              <use href="#m-bud" transform="translate(96,372) scale(.85) rotate(-10)"/>
+              <use href="#m-daisy" transform="translate(408,266) scale(.8) rotate(10)"/>
+              <use href="#m-branch" transform="translate(300,664) scale(.8) rotate(-24)"/>
+              <use href="#m-bud" transform="translate(352,432) scale(.7) rotate(18)"/>
+              <use href="#m-daisy" transform="translate(150,640) scale(.7) rotate(-30)"/>
+              <use href="#m-branch" transform="translate(448,120) scale(.75) rotate(140)"/>
+              <g fill="#fdfaf1" stroke="none">
+                <circle cx="118" cy="150" r="3.4"/><circle cx="380" cy="352" r="2.8"/>
+                <circle cx="90" cy="480" r="2.6"/><circle cx="430" cy="548" r="3"/>
+                <circle cx="250" cy="662" r="2.6"/><circle cx="170" cy="286" r="2.4"/>
+                <circle cx="340" cy="560" r="2.4"/>
+              </g>
+            </g>
+            <rect width="500" height="720" filter="url(#paper-grain)"/>
+          </svg>
+        </div>
+        <div class="env-glow"></div>
+
+        <!-- triangular flap, hinged along the top edge; the wax seal rides on its tip -->
+        <div class="env-flap">
+          <svg class="flap-face" viewBox="0 0 500 375" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,0 H500 L250,372 Z" fill="url(#flap-grad)"/>
+            <g clip-path="url(#flap-clip)">
+              <g filter="url(#emboss)" color="#fdfaf1">
+                <use href="#m-tulip" transform="translate(318,118) scale(1.5) rotate(10)"/>
+                <use href="#m-daisy" transform="translate(120,72) scale(1.25) rotate(-12)"/>
+                <use href="#m-daisy" transform="translate(196,164) scale(1.4) rotate(18)"/>
+                <use href="#m-bud" transform="translate(396,96) scale(1.1) rotate(-8)"/>
+                <use href="#m-branch" transform="translate(70,150) scale(1.05) rotate(-30)"/>
+                <use href="#m-branch" transform="translate(432,190) scale(.9) rotate(200)"/>
+                <use href="#m-bud" transform="translate(258,268) scale(.95) rotate(6)"/>
+                <use href="#m-daisy" transform="translate(316,306) scale(.8) rotate(-20)"/>
+                <g fill="#fdfaf1" stroke="none">
+                  <circle cx="170" cy="110" r="3.4"/><circle cx="250" cy="200" r="3"/>
+                  <circle cx="360" cy="190" r="2.8"/><circle cx="110" cy="140" r="2.6"/>
+                  <circle cx="290" cy="60" r="2.6"/><circle cx="222" cy="318" r="2.4"/>
+                </g>
+              </g>
+              <path d="M0,0 H500 L250,372 Z" filter="url(#paper-grain)"/>
+            </g>
+            <clipPath id="flap-clip"><path d="M0,0 H500 L250,372 Z"/></clipPath>
+            <path d="M1.5,1.5 L250,370 L498.5,1.5" fill="none" stroke="#d8cbae" stroke-width="1.4"/>
+            <path d="M1.5,2.8 L250,371.2 L498.5,2.8" fill="none" stroke="#fffef9" stroke-width=".9"/>
+          </svg>
+
+          <button class="seal" id="seal" type="button" aria-label="Open your invitation">
+            <span class="seal-glow"></span>
+            <svg class="seal-wax" viewBox="0 0 120 120" aria-hidden="true">
+              <path class="wax-edge" d="M60,5 C89,3 112,27 114,56 C116,87 93,113 61,114 C30,115 6,91 6,60 C6,30 30,7 60,5Z" fill="url(#wax-grad)"/>
+              <circle cx="60" cy="60" r="42" fill="url(#wax-inner)"/>
+              <circle cx="60" cy="60" r="42" fill="none" stroke="#8a682c" stroke-width="1.6" opacity=".8"/>
+              <circle cx="60" cy="60" r="38.5" fill="none" stroke="#f2e2b8" stroke-width=".8" opacity=".7"/>
+              <text x="60" y="70" text-anchor="middle" font-family="Great Vibes, cursive" font-size="34" fill="#8a682c" stroke="#f4e5b9" stroke-width=".5" paint-order="stroke">K&amp;F</text>
+              <ellipse cx="42" cy="34" rx="20" ry="11" fill="#fff6dd" opacity=".5" transform="rotate(-24 42 34)"/>
+            </svg>
+            <span class="seal-shine"></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+    <p class="opener-hint">Tap to Open Your Invitation</p>
+  </div>
+
+  <div class="backdrop" aria-hidden="true"></div>
+  <canvas class="particles" id="particles" aria-hidden="true"></canvas>
+
+  <!-- ============ MAIN INVITATION ============ -->
+  <main id="invitation" aria-hidden="true">
+
+    <!-- 1 · HERO -->
+    <section class="hero" id="hero">
+      <svg class="corner corner-tl" data-parallax="-0.12"><use href="#sym-corner"/></svg>
+      <svg class="corner corner-tr" data-parallax="-0.12"><use href="#sym-corner"/></svg>
+      <svg class="corner corner-bl" data-parallax="0.1"><use href="#sym-corner"/></svg>
+      <svg class="corner corner-br" data-parallax="0.1"><use href="#sym-corner"/></svg>
+
+      <div class="hero-inner" data-parallax="0.18">
+        <p class="hero-kicker hero-anim" style="--d:0">Together with their families</p>
+        <h1 class="hero-names">
+          <span class="hero-name hero-anim" style="--d:1">Kiflom</span>
+          <span class="hero-amp hero-anim" style="--d:2">&amp;</span>
+          <span class="hero-name hero-anim" style="--d:3">Feruz</span>
+        </h1>
+        <span class="gold-line hero-line hero-anim" style="--d:4"></span>
+        <p class="hero-invite hero-anim" style="--d:5">Joyfully invite you to celebrate their wedding</p>
+        <p class="hero-date hero-anim" style="--d:6">February 13, 2027</p>
+      </div>
+
+      <div class="scroll-cue hero-anim" style="--d:8" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- 2 · MESSAGE -->
+    <section class="section message">
+      <svg class="divider reveal"><use href="#sym-divider"/></svg>
+      <p class="quote reveal">Two hearts, one beautiful journey, and a lifetime of memories waiting to unfold.</p>
+      <p class="quote reveal">With love and happiness, we invite you to join us as we celebrate the beginning of our forever.</p>
+      <span class="gold-line reveal"></span>
+    </section>
+
+    <!-- 3 · COUNTDOWN -->
+    <section class="section countdown-section">
+      <p class="eyebrow reveal">Counting down to</p>
+      <h2 class="title reveal">Our Forever</h2>
+      <span class="gold-line reveal"></span>
+      <div class="countdown" id="countdown">
+        <div class="cd-box reveal" style="--i:0"><span class="cd-num" data-cd="days">0</span><span class="cd-label">Days</span></div>
+        <div class="cd-box reveal" style="--i:1"><span class="cd-num" data-cd="hours">00</span><span class="cd-label">Hours</span></div>
+        <div class="cd-box reveal" style="--i:2"><span class="cd-num" data-cd="minutes">00</span><span class="cd-label">Minutes</span></div>
+        <div class="cd-box reveal" style="--i:3"><span class="cd-num" data-cd="seconds">00</span><span class="cd-label">Seconds</span></div>
+      </div>
+      <p class="cd-date reveal">February 13, 2027</p>
+    </section>
+
+    <!-- 5 · DETAILS -->
+    <section class="section details-section">
+      <div class="details-card reveal">
+        <svg class="pin"><use href="#sym-pin"/></svg>
+        <p class="eyebrow">Our Special Day</p>
+        <p class="details-big">February 13, 2027</p>
+        <span class="gold-line reveal"></span>
+        <p class="eyebrow">Venue</p>
+        <p class="details-big">Espin Zar</p>
+        <span class="gold-line reveal"></span>
+        <p class="eyebrow">Address</p>
+        <address class="details-address">6 Chase Road<br>NW10 6HZ</address>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Espin+Zar%2C+6+Chase+Road%2C+NW10+6HZ" target="_blank" rel="noopener">View Location</a>
+      </div>
+    </section>
+
+    <!-- 6 · CLOSING -->
+    <section class="section closing">
+      <svg class="corner corner-bl" data-parallax="0.08"><use href="#sym-corner"/></svg>
+      <svg class="corner corner-br" data-parallax="0.08"><use href="#sym-corner"/></svg>
+      <p class="quote reveal">Your presence will make our special day even more meaningful.</p>
+      <p class="quote reveal">We look forward to celebrating this beautiful beginning with you.</p>
+      <svg class="divider divider-lg reveal"><use href="#sym-divider"/></svg>
+      <p class="eyebrow reveal">With love,</p>
+      <p class="closing-names reveal">Kiflom <span>&amp;</span> Feruz</p>
+      <span class="gold-line reveal"></span>
+      <p class="closing-date reveal">February 13, 2027</p>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
