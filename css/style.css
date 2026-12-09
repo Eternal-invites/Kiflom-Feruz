@@ -428,22 +428,30 @@ main { position: relative; z-index: 2; }
 .scroll-cue {
   position: absolute;
   left: 50%;
-  bottom: 34px;
-  width: 1px;
-  height: 46px;
-  margin-left: -.5px;
-  overflow: hidden;
+  bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transform: translateX(-50%) translateY(26px);
+  color: #111;
 }
-.scroll-cue span {
-  display: block;
-  width: 100%;
-  height: 100%;
-  background: linear-gradient(var(--gold), transparent);
-  animation: cue 2.6s ease-in-out infinite;
+.site-open .scroll-cue.hero-anim { transform: translateX(-50%); }
+.cue-text {
+  font-family: var(--caps);
+  font-size: .62rem;
+  letter-spacing: .38em;
+  margin-right: -.38em;
+  text-transform: uppercase;
 }
-@keyframes cue {
-  0%   { transform: translateY(-100%); }
-  60%, 100% { transform: translateY(100%); }
+.cue-arrow {
+  width: 18px;
+  height: 11px;
+  animation: cue-bounce 2.4s ease-in-out infinite;
+}
+@keyframes cue-bounce {
+  0%, 100% { transform: translateY(0);    opacity: .55; }
+  50%      { transform: translateY(6px);  opacity: 1; }
 }
 
 /* ---------- 5. Message ---------- */
