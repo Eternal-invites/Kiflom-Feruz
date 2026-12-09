@@ -11,8 +11,8 @@
   --gold: #C5A15B;
   --gold-deep: #A9823D;
   --white: #FFFFFF;
-  --ink: #6f5a33;
-  --ink-soft: #8d7a55;
+  --ink: #111111;
+  --ink-soft: #3a3a3a;
 
   --serif: "Cormorant Garamond", "Cormorant", Garamond, "Times New Roman", serif;
   --caps: "Cinzel", "Cormorant Garamond", serif;
@@ -243,7 +243,7 @@ address { font-style: normal; }
   font-size: clamp(.62rem, 2.6vw, .78rem);
   letter-spacing: .32em;
   text-transform: uppercase;
-  color: var(--gold-deep);
+  color: #111;
   text-align: center;
   padding: 0 1rem;
   animation: hint 2.8s ease-in-out infinite;
@@ -271,17 +271,14 @@ main { position: relative; z-index: 2; }
   font-size: clamp(.7rem, 2.6vw, .85rem);
   letter-spacing: .38em;
   text-transform: uppercase;
-  color: var(--gold-deep);
+  color: #111;
 }
 .title {
   font-weight: 400;
   font-size: clamp(2.1rem, 8vw, 3.4rem);
   line-height: 1.1;
   letter-spacing: .02em;
-  background: var(--gold-text);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #111;
 }
 .quote {
   max-width: 34ch;
@@ -339,7 +336,7 @@ main { position: relative; z-index: 2; }
   letter-spacing: .3em;
   text-transform: uppercase;
   text-decoration: none;
-  color: var(--gold-deep);
+  color: #111;
   background: linear-gradient(100deg, var(--gold-deep), var(--gold), var(--gold-deep)) no-repeat center / 0% 100%;
   transition: background-size .6s var(--ease), color .4s ease, outline-offset .4s ease;
 }
@@ -391,13 +388,8 @@ main { position: relative; z-index: 2; }
   letter-spacing: .14em;
   margin-right: -.14em;
   text-transform: uppercase;
-  background: var(--gold-text);
-  background-size: 200% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #111;
 }
-.site-open .hero-name { animation: shimmer 7s ease-in-out 2.5s infinite; }
 @keyframes shimmer {
   0%, 100% { background-position: 0% 0; }
   50%      { background-position: 100% 0; }
@@ -406,7 +398,7 @@ main { position: relative; z-index: 2; }
   font-family: var(--script);
   font-size: clamp(2.6rem, 11vw, 4.6rem);
   line-height: 1.25;
-  color: var(--gold);
+  color: #111;
 }
 .hero-invite {
   max-width: 26ch;
@@ -415,7 +407,7 @@ main { position: relative; z-index: 2; }
   letter-spacing: .3em;
   line-height: 2;
   text-transform: uppercase;
-  color: var(--gold-deep);
+  color: #111;
 }
 .hero-date {
   font-size: clamp(1.5rem, 6vw, 2.3rem);
@@ -484,7 +476,7 @@ main { position: relative; z-index: 2; }
   font-weight: 400;
   line-height: 1;
   font-variant-numeric: lining-nums tabular-nums;
-  color: var(--gold-deep);
+  color: #111;
 }
 .cd-label {
   font-family: var(--caps);
@@ -559,7 +551,7 @@ main { position: relative; z-index: 2; }
   font-size: clamp(.6rem, 2.3vw, .8rem);
   letter-spacing: .3em;
   text-transform: uppercase;
-  color: var(--gold-deep);
+  color: #111;
 }
 
 /* ---------- 8. Details ---------- */
@@ -595,19 +587,14 @@ main { position: relative; z-index: 2; }
   letter-spacing: .12em;
   line-height: 1.15;
   text-transform: uppercase;
-  background: var(--gold-text);
-  background-size: 200% 100%;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: #111;
 }
-.closing-names.is-in { animation: shimmer 7s ease-in-out 1.2s infinite; }
 .closing-names span {
   font-family: var(--script);
   font-size: .8em;
   letter-spacing: 0;
   text-transform: none;
-  -webkit-text-fill-color: var(--gold);
+  -webkit-text-fill-color: #111;
 }
 .closing-date { font-size: clamp(1.2rem, 4.8vw, 1.6rem); letter-spacing: .1em; color: var(--ink-soft); }
 .closing .divider.is-in { animation: bloom 2s var(--ease) both; }
